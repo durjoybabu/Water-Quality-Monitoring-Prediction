@@ -1,0 +1,39 @@
+# Python virtual environment
+venv/
+env/
+ENV/
+.venv/
+
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local environment variables & secrets
+.env
+.env.local
+
+# SQLite database (generated at runtime)
+data/water_quality.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# Logs
+*.log
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+.vercel
+
+# Local presentation & proposal documents (kept local only)
+system_architecture.png
+architecture_diagram.html
+Water_Quality_Monitoring_AI_Presentation.pdf
+AI_Water_Quality_Monitoring_Project_Proposal.pdf
+presentation_handbook.html
